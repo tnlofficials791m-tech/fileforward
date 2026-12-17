@@ -1,0 +1,4 @@
+telethon==1.46.0
+cryptg==0.6.1
+python-telegram-bot==22.8
+python-dotenv==1.2.4
